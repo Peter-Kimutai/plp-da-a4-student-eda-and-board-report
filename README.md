@@ -4,7 +4,7 @@ performance, and (2) a one-page Duka Electronics H1 2026 board report plus a
 live Looker Studio dashboard. Both are in this repository.
 
 
-##Engagemenrt 1 - County Education Office
+## Engagemenrt 1 - County Education Office
 ## Five key EDA insights
 1. Attendance is the dominant driver of average score (r ≈ +0.79). Each 10-point rise in attendance is associated with roughly +3 points in average score; High-attendance learners average ≈ +16 points above Low-attendance learners.
 
@@ -19,7 +19,7 @@ live Looker Studio dashboard. Both are in this repository.
 Recommendations: target At-Risk learners in Public schools with attendance < 60% first (largest, most modifiable effect), and fund attendance-first interventions (transport, feeding, community follow-up) rather than study-skills support as the primary lever.
 
 
-##Engagement 2 — Duka Electronics H1 2026 board report
+## Engagement 2 — Duka Electronics H1 2026 board report
 
 The board report is a single page with four charts (branch, product, channel,
 monthly trend), each carrying an insight title computed in code, KES units, and
