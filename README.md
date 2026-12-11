@@ -9,8 +9,6 @@ live Looker Studio dashboard. Both are in this repository.
 | Path | What it is |
 |---|---|
 | `generate_data.py` | Deterministic generators (students seed 55, Duka seed 2026) |
-| `student_performance.csv` | 1,200-row learner dataset (generated) |
-| `duka_sales.csv` | 1,000-order H1 2026 sales dataset (generated) |
 | `student_eda.ipynb` | Engagement 1 — full EDA (Structure → Findings) |
 | `board_report.ipynb` | Engagement 2 — storyboard, charts, before/after, one-page assembly |
 | `figures/` | 4 EDA charts, 4 board charts, `before.png`, `after.png`, dashboard screenshots |
